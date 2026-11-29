@@ -1,0 +1,83 @@
+.search-bar {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	padding: var(--spacing-regular) var(--spacing-regular);
+	caret-color: var(--accent);
+
+	background-color: var(--background);
+
+	border-radius: var(--corner-smooth);
+	border: 1px solid var(--border);
+
+	@supports (corner-shape: squircle) {
+		border-radius: var(--corner-smoothest);
+		corner-shape: squircle;
+	}
+}
+.search-bar--with-margin {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	caret-color: var(--accent);
+
+	padding: var(--spacing-little) var(--spacing-big);
+
+	margin-inline: auto;
+
+	background-color: var(--background);
+
+	border-radius: var(--corner-smooth);
+	border: 1px solid var(--border);
+
+	@supports (corner-shape: squircle) {
+		border-radius: var(--corner-smoothest);
+		corner-shape: squircle;
+	}
+}
+
+.search-bar--container {
+	position: relative;
+	display: inline-flex;
+	align-items: center;
+
+	& > svg {
+		position: absolute;
+		top: 50%;
+		transform: translateY(-50%);
+		pointer-events: none; /* клик проходит сквозь иконку в инпут */
+		z-index: 1;
+		width: 1.25rem;
+		height: 1.25rem;
+		color: var(--border); /* серый по умолчанию, подстройте */
+		transition: color 0.15s ease;
+	}
+	&:has(> .search-bar) > svg {
+		left: var(--spacing-regular);
+	}
+}
+
+.search-bar--container:has(> .search-bar) > .search-bar {
+	padding-left: calc(
+			var(--spacing-regular) + 1.25em + var(--spacing-little)
+	);
+}
+
+.search-bar--container:has(> .search-bar--with-margin) {
+	display: flex;
+	width: fit-content;
+	margin-inline: auto;
+}
+.search-bar--container:has(> .search-bar--with-margin) > svg {
+	left: var(--spacing-big);
+}
+.search-bar--container:has(> .search-bar--with-margin) > .search-bar--with-margin {
+	padding-left: calc(
+			var(--spacing-big) + 1.25rem + var(--spacing-little)
+	);
+}
+
+.search-bar--container:focus-within > svg {
+	color: var(--accent);
+}

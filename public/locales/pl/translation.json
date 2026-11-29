@@ -1,0 +1,48 @@
+{
+	"landing-title": "Notatki | Witamy",
+	"notes-title": "Notatki | Utwórz",
+	"notfound-title": "Notatki | 404",
+
+	"nav-logo": "Notatki",
+
+	"landing-hero_title": "Czyste, łatwe w użyciu notatki.",
+	"landing-hero_desc-line1": "prosta i czysta strona z notatkami,",
+	"landing-hero_desc-line2": "której możesz używać do wszystkich swoich potrzeb.",
+	"landing-hero-btn": "Utwórz notatki",
+
+	"landing-nav-link": "Notatki",
+
+	"notes-add-btn": "Dodaj notatkę",
+
+	"modal-title-edit": "Edytuj",
+	"modal-title-add": "Dodaj",
+
+	"modal-form_title-input--label": "Tytuł",
+	"modal-form_content-input--label": "Treść",
+	"modal-form_tags-input--label": "Tagi",
+
+	"modal-form_title-input--placeholder": "Tytuł...",
+	"modal-form_contet-input--placeholder": "Treść...",
+	"modal-form_tags-input--placeholder": "Tagi...",
+
+	"modal-cancel": "Anuluj",
+	"modal-save": "Zapisz",
+
+	"theme_light": "Jasny",
+	"theme_dark": "Ciemny",
+
+	"empty-state_title": "Brak notatek",
+	"empty-state_desc": "Utwórz nową notatkę, aby rozpocząć!",
+	"empty-state_btn": "Dodaj pierwszą notatkę",
+
+	"modal-close--aria-label": "Zamknij",
+
+	"not-found-title": "404",
+	"not-found-description-line1": "ups, strona, której szukasz, jest niedostępna lub nie istnieje!",
+	"not-found-description-line2": "spróbuj odświeżyć stronę albo przejść do strony głównej.",
+
+	"not-found-link": "Strona główna",
+
+	"search-bar--placeholder": "Szukaj...",
+	"search-bar--not-found": "Nie znaleziono wyników dla Twojego wyszukiwania:"
+}

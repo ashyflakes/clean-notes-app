@@ -1,0 +1,27 @@
+.theme-toggle {
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+
+	transition:
+			transform .2s ease,
+			background-color .2s ease;
+
+	padding: var(--spacing-small) var(--spacing-regular);
+	background-color: var(--background);
+
+	border-radius: var(--corner-regular);
+	border: 1px solid var(--border);
+
+	&:hover {
+		background-color: var(--surface);
+	}
+	&:active {
+		transform: translateY(var(--downward-small));
+	}
+
+	@supports (corner-shape: squircle) {
+		corner-shape: squircle;
+		border-radius: var(--corner-smoothest);
+	}
+}

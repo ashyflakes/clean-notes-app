@@ -1,0 +1,47 @@
+{
+	"landing-title": "Notas | Bem-vindo",
+	"notes-title": "Notas | Criar",
+	"notfound-title": "Notas | 404",
+
+	"nav-logo": "Notas",
+
+	"landing-hero_title": "Notas limpas e fáceis de usar.",
+	"landing-hero_desc-line1": "um site de notas simples e limpo,",
+	"landing-hero_desc-line2": "que você pode usar para todas as suas necessidades.",
+	"landing-hero-btn": "Criar notas",
+
+	"landing-nav-link": "Notas",
+
+	"notes-add-btn": "Adicionar uma nota",
+
+	"modal-title-edit": "Editar",
+	"modal-title-add": "Adicionar",
+	"modal-form_title-input--label": "Título",
+	"modal-form_content-input--label": "Conteúdo",
+	"modal-form_tags-input--label": "Tags",
+
+	"modal-form_title-input--placeholder": "Título...",
+	"modal-form_contet-input--placeholder": "Conteúdo...",
+	"modal-form_tags-input--placeholder": "Tags...",
+
+	"modal-cancel": "Cancelar",
+	"modal-save": "Salvar",
+
+	"theme_light": "Claro",
+	"theme_dark": "Escuro",
+
+	"empty-state_title": "Ainda não há notas",
+	"empty-state_desc": "Crie uma nova nota para começar!",
+	"empty-state_btn": "Adicione sua primeira nota",
+
+	"modal-close--aria-label": "Fechar",
+
+	"not-found-title": "404",
+	"not-found-description-line1": "ups, a página que procura está indisponível ou não existe!",
+	"not-found-description-line2": "tente recarregar a página ou ir para a página principal.",
+
+	"not-found-link": "Página principal",
+
+	"search-bar--placeholder": "Pesquisar...",
+	"search-bar--not-found": "Nenhum resultado encontrado para a sua pesquisa:"
+}

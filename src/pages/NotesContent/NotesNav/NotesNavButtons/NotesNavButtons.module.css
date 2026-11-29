@@ -1,0 +1,11 @@
+.notesNavButtons {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	gap: var(--spacing-regular);
+
+	button {
+		gap: var(--spacing-little);
+	}
+}

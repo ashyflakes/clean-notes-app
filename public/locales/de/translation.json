@@ -1,0 +1,48 @@
+{
+	"landing-title": "Notizen | Willkommen",
+	"notes-title": "Notizen | Erstellen",
+	"notfound-title": "Notizen | 404",
+
+	"nav-logo": "Notizen",
+
+	"landing-hero_title": "Übersichtliche, einfach zu bedienende Notizen.",
+	"landing-hero_desc-line1": "eine einfache und übersichtliche Notizwebsite,",
+	"landing-hero_desc-line2": "die Sie für alle Ihre Bedürfnisse nutzen können.",
+	"landing-hero-btn": "Notizen erstellen",
+
+	"landing-nav-link": "Notizen",
+
+	"notes-add-btn": "Eine Notiz hinzufügen",
+
+	"modal-title-edit": "Bearbeiten",
+	"modal-title-add": "Hinzufügen",
+
+	"modal-form_title-input--label": "Titel",
+	"modal-form_content-input--label": "Inhalt",
+	"modal-form_tags-input--label": "Tags",
+
+	"modal-form_title-input--placeholder": "Titel...",
+	"modal-form_contet-input--placeholder": "Inhalt...",
+	"modal-form_tags-input--placeholder": "Tags...",
+
+	"modal-cancel": "Abbrechen",
+	"modal-save": "Speichern",
+
+	"theme_light": "Hell",
+	"theme_dark": "Dunkel",
+
+	"empty-state_title": "Noch keine Notizen",
+	"empty-state_desc": "Erstellen Sie eine neue Notiz, um loszulegen!",
+	"empty-state_btn": "Fügen Sie Ihre erste Notiz hinzu",
+
+	"modal-close--aria-label": "Schließen",
+
+	"not-found-title": "404",
+	"not-found-description-line1": "upps, die Seite, die Sie suchen, ist nicht erreichbar oder existiert nicht!",
+	"not-found-description-line2": "versuchen Sie, die Seite neu zu laden, oder gehen Sie zur Hauptseite.",
+
+	"not-found-link": "Hauptseite",
+
+	"search-bar--placeholder": "Suchen...",
+	"search-bar--not-found": "Keine Ergebnisse für Ihre Suche gefunden:"
+}

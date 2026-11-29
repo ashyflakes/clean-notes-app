@@ -1,0 +1,45 @@
+.toggle {
+	border: 1px solid var(--border) !important;
+	background: var(--background) !important;
+	transition: background .2s ease, transform .2s ease;
+	padding: var(--spacing-medium) var(--spacing-regular);
+	border-radius: var(--corner-regular);
+
+	&:hover {
+		background-color: var(--surface) !important;
+	}
+	&:active {
+		transform: translateY(var(--downward-small));
+	}
+
+	@supports (corner-shape: squircle) {
+		corner-shape: squircle;
+		border-radius: var(--corner-smoothest);
+	}
+}
+
+.dropdown {
+	border-radius: var(--corner-smooth);
+	padding: var(--spacing-regular);
+
+	@supports (corner-shape: squircle) {
+		corner-shape: squircle;
+		border-radius: var(--corner-smoother);
+	}
+}
+.item {
+	border-radius: var(--corner-smooth);
+	font-size: var(--font-regular);
+	font-weight: 500;
+	transition: background-color .12s ease;
+
+	@supports (corner-shape: squircle) {
+		corner-shape: squircle;
+		border-radius: var(--corner-smoother);
+	}
+}
+
+.item[data-selected] {
+	background-color: var(--surface-muted);
+	color: var(--mantine-color-blue-9);
+}

@@ -1,0 +1,12 @@
+.notes-icon {
+	display: block;
+	object-fit: contain;
+	object-position: center;
+
+	height: 2.5rem;
+	width: 2.5rem;
+
+	fill: var(--accent);
+
+	aspect-ratio: 1;
+}

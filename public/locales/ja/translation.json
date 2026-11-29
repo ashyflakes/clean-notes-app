@@ -1,0 +1,48 @@
+{
+	"landing-title": "ノート | ようこそ",
+	"notes-title": "ノート | 作成",
+	"notfound-title": "ノート | 404",
+
+	"nav-logo": "ノート",
+
+	"landing-hero_title": "クリーンで使いやすいノート。",
+	"landing-hero_desc-line1": "シンプルでクリーンなノートサイト、",
+	"landing-hero_desc-line2": "あらゆる用途に使えます。",
+	"landing-hero-btn": "ノートを作成",
+
+	"landing-nav-link": "ノート",
+
+	"notes-add-btn": "ノートを追加",
+
+	"modal-title-edit": "ノートを編集",
+	"modal-title-add": "ノートを追加",
+
+	"modal-form_title-input--label": "タイトル",
+	"modal-form_content-input--label": "内容",
+	"modal-form_tags-input--label": "タグ",
+
+	"modal-form_title-input--placeholder": "タイトル...",
+	"modal-form_contet-input--placeholder": "内容...",
+	"modal-form_tags-input--placeholder": "タグ...",
+
+	"modal-cancel": "キャンセル",
+	"modal-save": "保存",
+
+	"theme_light": "ライト",
+	"theme_dark": "ダーク",
+
+	"empty-state_title": "ノートはまだありません",
+	"empty-state_desc": "新しいノートを作成して始めましょう！",
+	"empty-state_btn": "最初のノートを追加",
+
+	"modal-close--aria-label": "閉じる",
+
+	"not-found-title": "404",
+	"not-found-description-line1": "おっと、お探しのページはダウンしているか、存在しません！",
+	"not-found-description-line2": "ページを再読み込みするか、メインページに移動してみてください。",
+
+	"not-found-link": "メインページ",
+
+	"search-bar--placeholder": "検索...",
+	"search-bar--not-found": "検索結果が見つかりませんでした："
+}

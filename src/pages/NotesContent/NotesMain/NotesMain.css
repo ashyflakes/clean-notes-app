@@ -1,0 +1,25 @@
+.notes__main {
+	display: flex;
+	flex-direction: column;
+
+	.notes-main__section {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(25rem, 1fr));
+		grid-template-rows: auto 1fr auto;
+
+		align-items: stretch;
+		margin: var(--spacing-larger) var(--spacing-enormous);
+		gap: var(--spacing-large);
+	}
+}
+.notes-main__no-results {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	text-align: center;
+	gap: var(--spacing-medium);
+	margin-top: var(--spacing-larger);
+
+	font-size: var(--font-medium);
+	font-weight: 600;
+}

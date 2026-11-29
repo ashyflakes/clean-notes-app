@@ -1,0 +1,28 @@
+.resizable-text-input {
+	width: 100%;
+	padding: 1rem;
+	border: 2px solid var(--border);
+	border-radius: 1rem;
+	outline: none;
+	overflow: hidden !important;
+	background-color: var(--surface-muted);
+	caret-color: var(--accent);
+	font-size: var(--font-regular);
+
+	&:focus {
+		border-color: var(--accent);
+	}
+
+	@supports (corner-shape: squircle) {
+		corner-shape: squircle;
+		border-radius: 5rem;
+	}
+
+	@supports (resize: vertical) {
+		resize: vertical;
+	}
+
+	@supports (field-sizing: content) {
+		field-sizing: content;
+	}
+}

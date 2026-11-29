@@ -1,0 +1,30 @@
+.notes-main-card__actions {
+	display: none;
+	justify-content: flex-end;
+	align-items: center;
+	gap: var(--spacing-regular);
+
+	align-self: end;
+}
+
+.notes-main-card__actions {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-small);
+}
+.notes-main-card__buttons {
+	display: flex;
+	align-items: center;
+	gap: var(--spacing-small);
+}
+
+.notes-main-card__timestamp {
+	margin-right: auto;
+	font-size: var(--font-regularer);
+	color: var(--text-lighter);
+	white-space: nowrap;
+
+	@supports (user-select: none) {
+		user-select: none;
+	}
+}

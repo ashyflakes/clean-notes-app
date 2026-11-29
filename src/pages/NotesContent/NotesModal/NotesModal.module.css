@@ -1,0 +1,29 @@
+.notesModal {
+	position: fixed;
+	inset: 0;
+	margin: auto;
+	height: fit-content;
+
+	width: min(37.5rem, 90vw);
+	padding: var(--spacing-small) var(--spacing-regular);
+
+	border-radius: var(--corner-regular);
+	border: 1px solid var(--border);
+
+	background-color: var(--surface);
+
+	&::backdrop {
+		backdrop-filter: blur(2px);
+	}
+
+	@supports (user-select: none) {
+		user-select: none;
+	}
+
+	@supports (corner-shape: squircle) {
+		corner-shape: squircle;
+		border-radius: var(--corner-smoothest);
+	}
+}
+
+

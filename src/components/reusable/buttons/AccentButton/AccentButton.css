@@ -1,0 +1,49 @@
+.accent-button {
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+
+	background-color: var(--accent);
+	color: var(--text-white);
+	transition:
+			transform .2s ease,
+			background-color .2s ease,
+			color .2s ease;
+
+	font-weight: 600;
+
+	border-radius: var(--corner-regular);
+	padding: var(--spacing-small) var(--spacing-regular);
+
+	&:hover {
+		background-color: var(--accent-hover);
+	}
+	&:active {
+		background-color: var(--accent-active);
+		transform: translateY(var(--downward-small));
+	}
+
+	@supports (corner-shape: squircle) {
+		corner-shape: squircle;
+		border-radius: var(--corner-smoothest);
+	}
+
+	&.accent-button--ghost {
+		background-color: transparent;
+		color: var(--text-lighter);
+
+		&:hover {
+			background-color: color-mix(in srgb, var(--accent) 15%, transparent);
+			color: var(--accent);
+		}
+		&:active {
+			background-color: color-mix(in srgb, var(--accent) 25%, transparent);
+			transform: translateY(var(--downward-small));
+		}
+	}
+}
+
+.accent-button--icon-only {
+	padding: var(--spacing-small);
+	font-weight: 400;
+}

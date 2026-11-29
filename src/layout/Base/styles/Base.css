@@ -1,0 +1,43 @@
+*, *::before, *::after {
+	margin: 0;
+	padding: 0;
+}
+
+html {
+	scroll-behavior: smooth;
+	overflow-x: hidden;
+}
+
+:where(a[href]) {
+	text-decoration: none;
+	color: inherit;
+	display: inline-flex;
+	cursor: pointer;
+}
+:where(dialog) {
+	border: none;
+}
+:where(dialog::backdrop) {
+	background-color: rgba(0, 0, 0, 0.5);
+}
+:where(ul, ol) {
+	list-style: none;
+}
+:where(fieldset) {
+	border: none;
+}
+:where(button) {
+	display: inline-flex;
+	border: none;
+	cursor: pointer;
+}
+:where(svg) {
+	display: block;
+
+	object-fit: contain;
+	object-position: center;
+
+	aspect-ratio: 1;
+
+	fill: currentColor;
+}

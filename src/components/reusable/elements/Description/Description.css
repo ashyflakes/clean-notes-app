@@ -1,0 +1,8 @@
+.description {
+	display: flex;
+	flex-direction: column;
+
+	color: var(--text-lighter);
+
+	font-size: var(--font-medium);
+}

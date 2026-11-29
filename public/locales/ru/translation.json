@@ -1,0 +1,48 @@
+{
+	"landing-title": "Заметки | Главная",
+	"notes-title": "Заметки | Создать",
+	"notfound-title": "Заметки | 404",
+
+	"nav-logo": "Заметки",
+
+	"landing-hero_title": "Простые, чистые заметки",
+	"landing-hero_desc-line1": "простой и чистый веб-сайт для заметок,",
+	"landing-hero_desc-line2": "которые вы можете использовать как вам вздумается.",
+	"landing-hero-btn": "Создать заметки",
+
+	"landing-nav-link": "Заметки",
+
+	"notes-add-btn": "Добавить заметку",
+
+	"modal-title-edit": "Изменить",
+	"modal-title-add": "Добавить",
+
+	"modal-form_title-input--label": "Заголовок",
+	"modal-form_content-input--label": "Содержимое",
+	"modal-form_tags-input--label": "Теги",
+
+	"modal-form_title-input--placeholder": "Заголовок...",
+	"modal-form_contet-input--placeholder": "Содержимое...",
+	"modal-form_tags-input--placeholder": "Теги...",
+
+	"modal-cancel": "Отменить",
+	"modal-save": "Добавить",
+
+	"theme_light": "Светлая",
+	"theme_dark": "Темная",
+
+	"empty-state_title": "Нет заметок",
+	"empty-state_desc": "Создайте новую заметку, чтобы начать работать!",
+	"empty-state_btn": "Добавить свою первую заметку",
+
+	"modal-close--aria-label": "Закрыть",
+
+	"not-found-title": "404",
+	"not-found-description-line1": "упс, страница, которую вы ищете, недоступна или не существует!",
+	"not-found-description-line2": "попробуйте перезагрузить страницу или перейти на главную.",
+
+	"not-found-link": "Главная страница",
+
+	"search-bar--placeholder": "Поиск...",
+	"search-bar--not-found": "Ничего не найдено по вашему запросу"
+}

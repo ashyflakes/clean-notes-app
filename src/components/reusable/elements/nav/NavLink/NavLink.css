@@ -1,0 +1,17 @@
+.nav__link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+
+	color: var(--text-lighter);
+	transition: color .2s ease;
+
+	font-size: var(--font-medium);
+
+	&:hover {
+		color: var(--text-darker);
+	}
+	&:active {
+		color: var(--text-light);
+	}
+}

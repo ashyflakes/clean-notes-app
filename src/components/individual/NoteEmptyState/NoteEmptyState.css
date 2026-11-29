@@ -1,0 +1,23 @@
+.notes__empty-state {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+
+	gap: var(--spacing-regular);
+	margin-top: var(--spacing-giagantic);
+
+	:is(button:not([disabled])) {
+		gap: var(--spacing-little);
+	}
+}
+
+.notes-empty-state__title {
+	font-size: var(--font-big);
+	font-weight: 600;
+	color: var(--text-darker);
+}
+.notes-empty-state__subtitle {
+	color: var(--text-lighter);
+	font-size: var(--font-medium);
+}

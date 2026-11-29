@@ -1,0 +1,25 @@
+.nav-topbar {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	padding: var(--spacing-regular) var(--spacing-big);
+
+	background-color: var(--surface);
+
+	border-bottom-left-radius: var(--corner-smooth);
+	border-bottom-right-radius: var(--corner-smooth);
+
+	border-bottom: 1px solid var(--border);
+
+	width: 100%;
+	position: sticky;
+	z-index: 1000;
+	top: 0;
+
+	@supports (corner-bottom-shape: squircle) {
+		corner-bottom-shape: squircle;
+		border-bottom-left-radius: var(--corner-smoothest);
+		border-bottom-right-radius: var(--corner-smoothest);
+	}
+}

@@ -1,0 +1,22 @@
+.text-input {
+	width: 100%;
+	padding: 1rem;
+	border: 2px solid var(--border);
+	border-radius: 1rem;
+	outline: none;
+	background-color: var(--surface-muted);
+	caret-color: var(--accent);
+	font-size: var(--font-regular);
+
+	&:focus {
+		border-color: var(--accent);
+	}
+
+	@supports (corner-shape: squircle) {
+		corner-shape: squircle;
+		border-radius: 5rem;
+	}
+	@supports (field-sizing: content) {
+		field-sizing: content;
+	}
+}

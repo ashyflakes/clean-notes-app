@@ -1,0 +1,11 @@
+{
+	"semi": true,
+	"arrowParens": "avoid",
+	"endOfLine": "lf",
+	"rangeEnd": 100,
+	"proseWrap": "always",
+	"tabWidth": 4,
+	"useTabs": true,
+	"singleQuote": true,
+	"bracketSpacing": true
+}

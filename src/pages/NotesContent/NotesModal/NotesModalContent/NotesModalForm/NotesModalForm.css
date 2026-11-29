@@ -1,0 +1,43 @@
+.notes-modal__form {
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	gap: var(--spacing-regular);
+}
+.mantine-TagsInput-input {
+	width: 100%;
+	padding: 1rem;
+	border: 2px solid var(--border);
+	border-radius: 1rem;
+	outline: none;
+	background-color: var(--surface-muted);
+	color: var(--text-white);
+	font-family: "Montserrat Variable", sans-serif;
+	font-size: var(--font-regular);
+	caret-color: var(--accent);
+
+	&:focus {
+		border-color: var(--accent);
+	}
+
+	@supports (corner-shape: squircle) {
+		corner-shape: squircle;
+		border-radius: 5rem;
+	}
+	@supports (field-sizing: content) {
+		field-sizing: content;
+	}
+}
+.mantine-TagsInput-label {
+	font-weight: 400;
+	font-family: "Montserrat Variable", sans-serif;
+}
+.mantine-Toggle-root {
+	background-color: var(--surface-muted);
+	border: var(--border) 2px solid;
+
+	@supports (corner-shape: squircle) {
+		corner-shape: squircle;
+		border-radius: 5rem;
+	}
+}

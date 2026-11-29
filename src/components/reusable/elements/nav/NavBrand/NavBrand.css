@@ -1,0 +1,9 @@
+.nav-brand {
+	font-weight: 600;
+	font-size: var(--font-big);
+	transition: color .05s ease;
+
+	&:active {
+		color: var(--text-lighter);
+	}
+}

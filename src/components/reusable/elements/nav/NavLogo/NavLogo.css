@@ -1,0 +1,8 @@
+.nav-logo {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	margin-right: auto;
+
+	gap: var(--spacing-regular);
+}

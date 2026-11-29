@@ -1,0 +1,8 @@
+.notesModalContent {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+
+	background-color: var(--surface);
+	padding: var(--spacing-big);
+}

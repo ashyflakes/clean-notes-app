@@ -1,0 +1,42 @@
+.notes-modal__header {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	margin-bottom: var(--spacing-medium);
+}
+
+.notes-modal__close-button {
+	display: inline-flex;
+	justify-content: center;
+	align-items: center;
+
+	margin-left: auto;
+
+	padding: var(--spacing-small);
+
+	background-color: var(--background);
+	border: 1px solid var(--border);
+	transition:
+			background-color .2s ease,
+			transform .2s ease;
+	border-radius: var(--corner-regular);
+
+	.notes-modal__close-icon {
+		height: 1rem;
+		width: 1rem;
+		fill: var(--text-darker);
+	}
+
+	&:hover {
+		background-color: var(--surface);
+	}
+	&:active {
+		transform: translateY(var(--downward-small));
+	}
+
+	@supports (corner-shape: squircle) {
+		corner-shape: squircle;
+		border-radius: var(--corner-smoothest);
+	}
+}
